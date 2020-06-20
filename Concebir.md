@@ -18,6 +18,8 @@
 ![](https://scontent.feoh1-1.fna.fbcdn.net/v/t1.15752-9/104734678_2478977679080448_8302206911276131540_n.png?_nc_cat=108&_nc_sid=b96e70&_nc_eui2=AeHNKgLCSc41ltotWXr6YuLks1hM1SvzW96zWEzVK_Nb3uXwkQOX4C4C2keaNIRqQJLwa4MNuL7C3OfrnXGbIkLL&_nc_oc=AQnfkpTLk0qKL01l2jGUXuFyHvV-GqAOK07oZ2tLY2IvBiO3iQmI19zdNoQipHyLbuc&_nc_ht=scontent.feoh1-1.fna&oh=e1ff159eb88f51735e738de1dab1fee6&oe=5F13BB69)
 
 ## - Validación de al menos 5 usuarios 
+
+
  ### Esta en proceso 
 
 ## Pitch de identificación de problemas a resolver (22/Jun-26/Jun):
