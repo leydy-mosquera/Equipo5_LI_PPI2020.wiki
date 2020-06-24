@@ -20,10 +20,22 @@
 ## - Validación de al menos 5 usuarios 
 
 
- ### Esta en proceso 
+### Esta en proceso 
 
-## Pitch de identificación de problemas a resolver (22/Jun-26/Jun):
-
-## Informe: Declaración de el problema e identificación de la solución
-
-## Módulos responsables: IR 
+<table style="width:100%">
+  <tr>
+    <th>Firstname</th>
+    <th>Lastname</th>
+    <th>Age</th>
+  </tr>
+  <tr>
+    <td>Jill</td>
+    <td>Smith</td>
+    <td>50</td>
+  </tr>
+  <tr>
+    <td>Eve</td>
+    <td>Jackson</td>
+    <td>94</td>
+  </tr>
+</table>
