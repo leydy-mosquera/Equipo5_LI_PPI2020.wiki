@@ -1,7 +1,7 @@
 # Belleza sin limite 
 
 ## - Diagrama de espina de pescado 
-![](https://scontent.feoh1-1.fna.fbcdn.net/v/t1.15752-9/104777305_592693408118880_7776121370914596596_n.png?_nc_cat=102&_nc_sid=b96e70&_nc_eui2=AeETS0vTBPSYzKK5Xb_xGVhQODlVRkkkg3c4OVVGSSSDdy9YmIDDGk5hj50aRpkGBAGeWrvYONeWRHU4071NUujy&_nc_oc=AQm3yxItGvz7ctszmMHLPXX4MigBmFUQHrXbTHMebs8twh9-c8VdKYTiATD_rGqYmuQ&_nc_ht=scontent.feoh1-1.fna&oh=15ff08f2ab44b0eb6197084fe7a606f6&oe=5F125E9E)
+![](https://photos.google.com/photo/AF1QipM1-FcMa3e0KaBy2T2fseMVkL_1r9sK8pR60X2n)
 
 ## - Declaración de de la situación de el problema  
 
