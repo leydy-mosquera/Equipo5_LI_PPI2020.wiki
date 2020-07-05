@@ -1,7 +1,7 @@
 # Belleza sin limite 
 
 ## - Diagrama de espina de pescado 
-![](https://photos.google.com/photo/AF1QipM1-FcMa3e0KaBy2T2fseMVkL_1r9sK8pR60X2n)
+https://photos.google.com/photo/AF1QipM1-FcMa3e0KaBy2T2fseMVkL_1r9sK8pR60X2n
 
 ## - Declaración de de la situación de el problema  
 
