@@ -12,11 +12,11 @@ elleza sin limite
 ## - Identificación de los interesados 
  
 ### Personas que usaran el sistema: Clientes.
-### Personas interesadas en el sistema: Dueñ@s del salón.
+### Personas interesadas en el sistema: Dueñ@s del salón.![](https://scontent.feoh1-1.fna.fbcdn.net/v/t1.0-9/83043667_930604077460159_3555150824137108368_n.jpg?_nc_cat=111&_nc_sid=8024bb&_nc_eui2=AeG4BF6VjVIM9F6g2Q6C9WHUKl-9pvzvrN0qX72m_O-s3bb_XX30zNm8WLOPpM2I6oZYO0qAeyt2m6cux8htYBuf&_nc_oc=AQkYjnbroo8a9PwxB8m3vF90pBhh4VuEd6sutL1jETkyMJux7R5u8tq9G3ZUzAnov-A&_nc_ht=scontent.feoh1-1.fna&oh=ab67d193f814f3a6ffa569176d9629e6&oe=5F27CAB2)
 
 ## - Visión de el producto
 
-![](https://scontent.feoh1-1.fna.fbcdn.net/v/t1.0-9/107666166_930591594128074_3028429117538268137_n.jpg?_nc_cat=109&_nc_sid=8024bb&_nc_eui2=AeFYc3ewVrmairi_hVLGCZWQue2BdKfjGwS57YF0p-MbBKvYcpdreTcVOiQls27ZPIp5F1NL6A9gtbxZtQ2eOF-O&_nc_oc=AQk2VpvB9GGyPgo-_UKPbQXYlk4tXZ1tjBl9FpEDlJd9IlBUbUpsZ5I93I141Cw4Ma4&_nc_ht=scontent.feoh1-1.fna&oh=ecd2eb45de7b178aff9e3e7ce36c106e&oe=5F28E2FD)
+
 
 
 
