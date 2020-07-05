@@ -7,7 +7,7 @@ elleza sin limite
 
 ## - Declaración de de la situación de el problema  
 
-### Hemos observado que los 3 salones de belleza que están ubicados en el sector del salado suelen llenarse mucho y se dificulta el trabajo. Esto se debe gracias a que no hay un buen manejo de horarios y muchas veces porque hay retrasó en el personal, Y por lo tanto queremos con este proyecto disminuir las aglomeraciones y que haya un mejor manejo de los salones para la comodidad de los clientes.
+### Observamos que los 3 salones de belleza que están ubicados en el sector del salado suelen llenarse mucho y se dificulta el trabajo. Esto se debe gracias a que no hay un buen manejo de horarios y muchas veces porque hay retrasó en el personal del servicio que allí se ofrece, Y por lo tanto queremos disminuir las aglomeraciones y que haya un mejor manejo de los salones para la comodidad de los clientes.
 
 ## - Identificación de los interesados 
  
