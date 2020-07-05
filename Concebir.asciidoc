@@ -1,8 +1,8 @@
 # Belleza sin limite 
 
-## - Diagrama de espina de pescado 
-![](https://scontent.feoh1-1.fna.fbcdn.net/v/t1.0-9/106333626_930512554135978_3991850610747622342_n.jpg?_nc_cat=110&_nc_sid=8024bb&_nc_eui2=AeG_lKpNOhqDxCpPx35kyXGuXOD2nqxmTIRc4PaerGZMhPCJfCWvgJmP7ZFLe626Gc4YfosxCQf7_nPzp21NaS_A&_nc_oc=AQnLEHQICBP4CiyYbR_-929LDgNIWYiTJ1MHauYm6QoLxbaU9-lqZJnHYFYusch8QGw&_nc_ht=scontent.feoh1-1.fna&oh=6a199c33b2f5b04cb6ce0f2b7075c5e9&oe=5F274C24)
+## - Diagrama de espina de pescado.
 
+https://scontent.feoh1-1.fna.fbcdn.net/v/t1.0-9/107666166_930591594128074_3028429117538268137_n.jpg?_nc_cat=109&_nc_sid=8024bb&_nc_eui2=AeFYc3ewVrmairi_hVLGCZWQue2BdKfjGwS57YF0p-MbBKvYcpdreTcVOiQls27ZPIp5F1NL6A9gtbxZtQ2eOF-O&_nc_oc=AQk2VpvB9GGyPgo-_UKPbQXYlk4tXZ1tjBl9FpEDlJd9IlBUbUpsZ5I93I141Cw4Ma4&_nc_ht=scontent.feoh1-1.fna&oh=ecd2eb45de7b178aff9e3e7ce36c106e&oe=5F28E2FD[b]
 ## - Declaración de de la situación de el problema  
 
 ### Hemos observado que los 3 salones de belleza que están ubicados en el sector del salado suelen llenarse mucho y se dificulta el trabajo. Esto se debe gracias a que no hay un buen manejo de horarios y muchas veces porque hay retrasó en el personal, Y por lo tanto queremos con este proyecto disminuir las aglomeraciones y que haya un mejor manejo de los salones para la comodidad de los clientes.
