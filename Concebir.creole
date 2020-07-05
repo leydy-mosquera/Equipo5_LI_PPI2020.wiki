@@ -15,7 +15,7 @@
 ### Personas interesadas en el sistema: Dueñ@s del salón.
 
 ## - Visión de el producto
-!https://www.facebook.com/photo.php?fbid=930591590794741&set=a.308663762987530&type=3&theater!
+[[|https://www.facebook.com/photo.php?fbid=930591590794741&set=a.308663762987530&type=3&theater]]
 
 Es un proyecto para clientes de los locales de belleza pertenecientes al barrio el salado, que tienen que esperar varios minutos y horas en los salones para poder ser atendidos, muchas veces sin éxito, se llama belleza sin límite  y es una plataforma móvil que permitirá reservar citas, ver el precio de los productos y cuánto vale lo que quieres que te hagan, desde el dispositivo a diferencia de ir a el lugar donde se encuentra el salón personalmente, nuestro producto le ahorra tiempo y esfuerzo a los clientes.
 
