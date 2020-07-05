@@ -1,7 +1,7 @@
 # Belleza sin limite 
 
 ## - Diagrama de espina de pescado
-
+![file:///C:/Users/yusti/Downloads/Visionpp.png](bn)
 
 
 
