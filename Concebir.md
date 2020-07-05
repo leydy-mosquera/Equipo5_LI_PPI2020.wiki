@@ -16,9 +16,6 @@ elleza sin limite
 
 ## - Visión de el producto
 
-Es un proyecto para clientes de los locales de belleza pertenecientes al barrio el salado, que tienen que esperar varios minutos y horas en los salones para poder ser atendidos, muchas veces sin éxito, se llama belleza sin límite  y es una plataforma móvil que permitirá reservar citas, ver el precio de los productos y cuánto vale lo que quieres que te hagan, desde el dispositivo a diferencia de ir a el lugar donde se encuentra el salón personalmente, nuestro producto le ahorra tiempo y esfuerzo a los clientes.
-
-
 ![](https://scontent.feoh1-1.fna.fbcdn.net/v/t1.0-9/107666166_930591594128074_3028429117538268137_n.jpg?_nc_cat=109&_nc_sid=8024bb&_nc_eui2=AeFYc3ewVrmairi_hVLGCZWQue2BdKfjGwS57YF0p-MbBKvYcpdreTcVOiQls27ZPIp5F1NL6A9gtbxZtQ2eOF-O&_nc_oc=AQk2VpvB9GGyPgo-_UKPbQXYlk4tXZ1tjBl9FpEDlJd9IlBUbUpsZ5I93I141Cw4Ma4&_nc_ht=scontent.feoh1-1.fna&oh=ecd2eb45de7b178aff9e3e7ce36c106e&oe=5F28E2FD)
 
 
