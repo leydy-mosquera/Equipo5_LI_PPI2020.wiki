@@ -21,7 +21,7 @@ elleza sin limite
 
 
 ## - Validación de al menos 5 usuarios
-![](https://www.facebook.com/photo.php?fbid=947646522422581&set=a.308663762987530&type=3&theater)1)
+![](https://scontent.feoh3-1.fna.fbcdn.net/v/t1.0-9/116226597_947646525755914_1786230189101750181_n.jpg?_nc_cat=109&_nc_sid=8024bb&_nc_eui2=AeFZS5UkQ1RfebJzxrGOq0S5SBvoyvxNnwpIG-jK_E2fChX0-k1jndBW_oohU1SsUfSGJigne_V9K5dKVGWNOA9Q&_nc_ohc=8m4X1zurE5kAX9Vr0Uf&_nc_ht=scontent.feoh3-1.fna&oh=6316397bdc34ca56f526e4c902d0d130&oe=5F45E374)
 
 
 
