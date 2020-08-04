@@ -1,5 +1,5 @@
 # Prototipo sucio o de baja fidelidad
-[Prototipo sucio ](https://marvelapp.com/prototype/24agfa36)
+[Belleza sin límite](https://marvelapp.com/prototype/24agfa36)
 
 ## Historias de usuario
 
