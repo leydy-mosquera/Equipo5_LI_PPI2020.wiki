@@ -20,9 +20,9 @@
 
 8. Ser atendida con respeto
 
-9.Que el servicio sea rápido y satisfactorio 
+9. Que el servicio sea rápido y satisfactorio 
 
-10.Que los precios estén al día
+10. Que los precios estén al día
 
 
 ### Validación con 5 usuarios
