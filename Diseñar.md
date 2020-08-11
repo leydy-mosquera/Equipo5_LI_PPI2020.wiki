@@ -51,6 +51,6 @@
 - El sistemas sera actualizado. 
 
 ## Mapa de historia de usuario:
-(https://app.lucidchart.com/documents/edit/88e58612-ff01-4ace-a3e2-6912731f7d92/0_0?beaconFlowId=B8E0720E3597F2D8)
+![https://app.lucidchart.com/documents/edit/88e58612-ff01-4ace-a3e2-6912731f7d92/0_0?beaconFlowId=B8E0720E3597F2D](https://app.lucidchart.com/documents/edit/88e58612-ff01-4ace-a3e2-6912731f7d92/0_0?beaconFlowId=B8E0720E3597F2D8)
 
 ### Validación con 5 usuarios
