@@ -1,59 +1,50 @@
 # Prototipo sucio o de baja fidelidad
 [Belleza sin límite](https://marvelapp.com/prototype/24agfa36)
 
-#####  Historias de usuario y criterios de aceptación.
-### Como cliente yo quiero...
+#  Historias de usuario y criterios de aceptación.
 
+### Como cliente yo quiero...
 1. Reservar una cita con fecha y hora en el lugar de belleza
 ### Criterios de aceptación: 
-- El cliente puede reservar con hora y fecha en la aplicación, para tener una cita en el lugar de belleza.
+- El cliente puede reservar una cita con fecha y hora en la aplicación en los horarios del local.
 
 ### Como cliente yo quiero...
-
 2. Al reservar la cita ser atendida en el horario establecido.
 ### Criterios de aceptación:
-- El cliente al llegar al lugar de belleza en la fecha y horario establecido se atenderá inmediatamente.
+- El cliente al llegar al lugar de belleza en la fecha y hora establecida se atenderá inmediatamente.
+- El sistema enviará una confirmación y un recordatorio de la cita.
 
 ### Como cliente yo quiero...
-
 3. Entrar a la pagina y ver que estilos me podría hacer
 ### Criterios de aceptación:
 -El cliente después de iniciar sesión podrá ver todos los estilos y productos que ofrece el local.
 
 ### Como cliente yo quiero...
-
 4. Poder registrarme sin ningún inconveniente
 ### Criterios de aceptación:
 - El sistema enviara una confirmación de que ingreso correctamente a la pagina.
+- El cliente deberá ingresar el código que se le mande al correo para confirmar su cuenta.
 
 ### Como cliente yo quiero...
-
 5. Saber que persona será la que me atenderá
 ### Criterios de aceptación:
-- El cliente sabrá quien lo atenderá cuando aparte una cita.
+- El cliente sabrá quien lo atenderá cuando pregunte en el chat.
 
 ### Como cliente yo quiero...
- 
 6. Comunicarme con la persona que me atenderá de manera oportuna
 ### Criterios de aceptación:
 - Después de saber quien lo atiende podrá comunicarse con él por medio de un chat.
+- Sera atendido únicamente en los horarios de atención del local.
 
 ### Como cliente yo quiero...
-
-7. Que me resuelvan las dudas que tenga de manera oportuna 
-### Criterios de aceptación:
-- La pagina tendrá un chat para resolver dudas de los clientes.
-
-### Como cliente yo quiero...
-
-8. Que los precios estén al día
+7. Que los precios estén al día
 ### Criterios de aceptación:
 - El sistemas sera actualizado. 
 
-## Mapa de historia de usuario:
+# Mapa de historia de usuario:
 https://app.lucidchart.com/invitations/accept/42d97cf6-3e83-4791-9459-eae96df082f6
 
-## Flujo de tarea
+# Flujo de tarea
 https://app.lucidchart.com/invitations/accept/46ddab48-5ae3-40b2-8103-d9351185f75a
 
-### Validación con 5 usuarios
+# Validación con 5 usuarios
