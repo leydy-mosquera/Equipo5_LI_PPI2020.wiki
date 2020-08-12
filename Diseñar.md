@@ -1,7 +1,7 @@
 # Prototipo sucio o de baja fidelidad
 [Belleza sin límite](https://marvelapp.com/prototype/24agfa36)
 
-## Historias de usuario y criterios de aceptación.
+#####  Historias de usuario y criterios de aceptación.
 ### Como cliente yo quiero...
 
 1. Reservar una cita con fecha y hora en el lugar de belleza
