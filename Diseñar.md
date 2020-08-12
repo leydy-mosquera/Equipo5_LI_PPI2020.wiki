@@ -53,4 +53,5 @@
 ## Mapa de historia de usuario:
 https://app.lucidchart.com/invitations/accept/42d97cf6-3e83-4791-9459-eae96df082f6
 
+
 ### Validación con 5 usuarios
