@@ -53,5 +53,7 @@
 ## Mapa de historia de usuario:
 https://app.lucidchart.com/invitations/accept/42d97cf6-3e83-4791-9459-eae96df082f6
 
+## Flujo de tarea
+https://app.lucidchart.com/invitations/accept/46ddab48-5ae3-40b2-8103-d9351185f75a
 
 ### Validación con 5 usuarios
