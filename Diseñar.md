@@ -1,4 +1,4 @@
-# Prototipo sucio o de baja fidelidad
+# Prototipo alta fidelidad
 [Belleza sin límite](https://marvelapp.com/prototype/24agfa36)
 
 #  Historias de usuario y criterios de aceptación.
