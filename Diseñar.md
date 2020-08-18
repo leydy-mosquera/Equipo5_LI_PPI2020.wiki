@@ -39,7 +39,7 @@
 ### Como cliente yo quiero...
 7. Que los precios estén al día
 ### Criterios de aceptación:
-- El sistemas sera actualizado. 
+- El sistema sera actualizado. 
 
 # Mapa de historia de usuario:
 ![](https://github.com/leydy-mosquera/Equipo5_LI_PPI2020/blob/master/mapa%20de%20historia%20de%20usuario.PNG?raw=true)
