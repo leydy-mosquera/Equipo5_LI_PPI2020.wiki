@@ -42,11 +42,11 @@
 - El sistemas sera actualizado. 
 
 # Mapa de historia de usuario:
-[[https://github.com/leydy-mosquera/Equipo5_LI_PPI2020/blob/master/flujo%20tarea.PNG?raw=true]]
+![]([https://github.com/leydy-mosquera/Equipo5_LI_PPI2020/blob/master/flujo%20tarea.PNG?raw=true)
 
 
 # Flujo de tarea
-[[https://github.com/leydy-mosquera/Equipo5_LI_PPI2020/blob/master/mapa%20de%20historia%20de%20usuario.PNG?raw=true]]
+![](https://github.com/leydy-mosquera/Equipo5_LI_PPI2020/blob/master/mapa%20de%20historia%20de%20usuario.PNG?raw=true)
 
 
 # Validación con 5 usuarios
