@@ -15,9 +15,9 @@
 
 ## - Visión de el producto
 
-![](https://scontent.feoh1-1.fna.fbcdn.net/v/t1.0-9/83043667_930604077460159_3555150824137108368_n.jpg?_nc_cat=111&_nc_sid=8024bb&_nc_eui2=AeG4BF6VjVIM9F6g2Q6C9WHUKl-9pvzvrN0qX72m_O-s3bb_XX30zNm8WLOPpM2I6oZYO0qAeyt2m6cux8htYBuf&_nc_oc=AQkYjnbroo8a9PwxB8m3vF90pBhh4VuEd6sutL1jETkyMJux7R5u8tq9G3ZUzAnov-A&_nc_ht=scontent.feoh1-1.fna&oh=ab67d193f814f3a6ffa569176d9629e6&oe=5F27CAB2)
+![](https://github.com/leydy-mosquera/Equipo5_LI_PPI2020/blob/master/vivi.png?raw=true)
 
 
 
 ## - Validación de al menos 5 usuarios
-![](https://scontent.feoh3-1.fna.fbcdn.net/v/t1.0-9/116226597_947646525755914_1786230189101750181_n.jpg?_nc_cat=109&_nc_sid=8024bb&_nc_eui2=AeFZS5UkQ1RfebJzxrGOq0S5SBvoyvxNnwpIG-jK_E2fChX0-k1jndBW_oohU1SsUfSGJigne_V9K5dKVGWNOA9Q&_nc_ohc=8m4X1zurE5kAX9Vr0Uf&_nc_ht=scontent.feoh3-1.fna&oh=6316397bdc34ca56f526e4c902d0d130&oe=5F45E374)
+![](https://github.com/leydy-mosquera/Equipo5_LI_PPI2020/blob/master/validacion.png?raw=true)
