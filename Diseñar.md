@@ -7,37 +7,33 @@
 1. Reservar una cita con fecha y hora en el lugar de belleza
 ### Criterios de aceptación: 
 - El cliente puede reservar una cita con fecha y hora en la aplicación en los horarios del local.
-
-### Como cliente yo quiero...
-2. Al reservar la cita ser atendida en el horario establecido.
-### Criterios de aceptación:
-- El cliente al llegar al lugar de belleza en la fecha y hora establecida se atenderá inmediatamente.
+- El sistema validará si la hora y fecha aún esta disponible o si ya ha sido reservada por otro cliente.
 - El sistema enviará una confirmación y un recordatorio de la cita.
 
 ### Como cliente yo quiero...
-3. Entrar a la pagina y ver que estilos me podría hacer
+2. Entrar a la pagina y ver que estilos me podría hacer
 ### Criterios de aceptación:
 -El cliente después de iniciar sesión podrá ver todos los estilos y productos que ofrece el local.
 
 ### Como cliente yo quiero...
-4. Poder registrarme sin ningún inconveniente
+3. Poder registrarme sin ningún inconveniente
 ### Criterios de aceptación:
 - El sistema enviara una confirmación de que ingreso correctamente a la pagina.
 - El cliente deberá ingresar el código que se le mande al correo para confirmar su cuenta.
 
 ### Como cliente yo quiero...
-5. Saber que persona será la que me atenderá
+4. Saber que persona será la que me atenderá
 ### Criterios de aceptación:
 - El cliente sabrá quien lo atenderá cuando pregunte en el chat.
 
 ### Como cliente yo quiero...
-6. Comunicarme con la persona que me atenderá de manera oportuna
+5. Comunicarme con la persona que me atenderá de manera oportuna
 ### Criterios de aceptación:
 - Después de saber quien lo atiende podrá comunicarse con él por medio de un chat.
 - Sera atendido únicamente en los horarios de atención del local.
 
 ### Como cliente yo quiero...
-7. Que los precios estén al día
+6. Que los precios estén al día
 ### Criterios de aceptación:
 - El sistema sera actualizado. 
 
@@ -50,9 +46,7 @@
 ![](https://github.com/leydy-mosquera/Equipo5_LI_PPI2020/blob/master/flujo%20tarea.PNG?raw=true)
 
 Cuadro de objetos
-
-![](https://github.com/leydy-mosquera/Equipo5_LI_PPI2020/blob/master/objeto2.png?raw=true)
-    ![](https://github.com/leydy-mosquera/Equipo5_LI_PPI2020/blob/master/objeto.png?raw=true)
+![](https://app.lucidchart.com/invitations/accept/59ca9892-9a69-44c8-b2cc-5d80a6cea51f)
 
 # Validación con 5 usuarios
 ![](https://github.com/leydy-mosquera/Equipo5_LI_PPI2020/blob/master/Validacion2.png?raw=true)
