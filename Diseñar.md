@@ -49,6 +49,8 @@
 
 ![](https://github.com/leydy-mosquera/Equipo5_LI_PPI2020/blob/master/flujo%20tarea.PNG?raw=true)
 
+Cuadro de objetos
+https://app.lucidchart.com/invitations/accept/59ca9892-9a69-44c8-b2cc-5d80a6cea51f
 
 # Validación con 5 usuarios
 ![](https://github.com/leydy-mosquera/Equipo5_LI_PPI2020/blob/master/Validacion2.png?raw=true)
