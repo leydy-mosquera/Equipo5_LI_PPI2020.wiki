@@ -52,8 +52,7 @@
 Cuadro de objetos
 
 ![](https://github.com/leydy-mosquera/Equipo5_LI_PPI2020/blob/master/objeto2.png?raw=true)
-
-![](https://github.com/leydy-mosquera/Equipo5_LI_PPI2020/blob/master/objeto.png?raw=true)
+    ![](https://github.com/leydy-mosquera/Equipo5_LI_PPI2020/blob/master/objeto.png?raw=true)
 
 # Validación con 5 usuarios
 ![](https://github.com/leydy-mosquera/Equipo5_LI_PPI2020/blob/master/Validacion2.png?raw=true)
