@@ -1,3 +1,3 @@
 # Producto minimo viable
 
-### https://codesandbox.io/s/eloquent-perlman-jko5i?file=/src/components/Registro.js
+### https://codesandbox.io/s/belleza-sin-limite-envuu?file=/src/components/Registro.js
