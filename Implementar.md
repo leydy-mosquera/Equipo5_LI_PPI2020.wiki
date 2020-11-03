@@ -7,7 +7,7 @@
 
 
 # Video del proyecto
-[Video](https://www.youtube.com/watch?v=UQoGyXBKsK0&feature=youtu.be)
+![](https://www.youtube.com/watch?v=UQoGyXBKsK0&feature=youtu.be)
 
 
 # Modelo lógico
