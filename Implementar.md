@@ -15,5 +15,5 @@
 ![](https://github.com/leydy-mosquera/Equipo5_LI_PPI2020/blob/master/Diagrama%20Entidad%20-%20Relaci%C3%B3n%20-P%C3%A1gina-2%20(1).png?raw=true)
 
 
-
-# Bases de datos
+# Base de datos
+![](https://github.com/leydy-mosquera/Equipo5_LI_PPI2020/blob/master/bases%20de%20datos.png?raw=true)
