@@ -4,4 +4,4 @@
 
 # Modelo de entidad 
 # Video del proyecto
-![](https://www.youtube.com/watch?v=UQoGyXBKsK0&feature=youtu.be)
+[Video](https://www.youtube.com/watch?v=UQoGyXBKsK0&feature=youtu.be)
