@@ -1,6 +1,6 @@
 # Producto mínimo viable
 
-[Proyecto](https://codesandbox.io/s/belleza-sin-limite-envuu?file=/src/components/Registro.js)
+[Proyecto](https://envuu.csb.app/)
 
 # Modelo de entidad 
 
